@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "feed_id": "WHIPSHAW_RECURRING_MARKET_BRIEF",
-  "retrieved_at": "2026-12-04T22:42:57.902193+00:00",
+  "retrieved_at": "2026-12-05T03:52:11.563633+00:00",
   "headline": "SPY, oil and market breadth proxies: latest observed prices and sourced context",
   "market_observations": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "metric": "wti_price",
-      "value": 83.07,
+      "value": 83.150002,
       "units": "USD",
       "observed_at": "2026-12-04T21:59:58+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1m&range=1d",
