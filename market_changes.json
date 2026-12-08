@@ -3,23 +3,23 @@
   "findings": [
     {
       "metric": "spy_price",
-      "previous": 728.080017,
-      "current": 719.788574,
-      "delta": -8.291443,
+      "previous": 719.788574,
+      "current": 721.140015,
+      "delta": 1.351441,
       "units": "USD",
-      "previous_observed_at": "2026-12-04T21:00:00+00:00",
-      "observed_at": "2026-12-07T20:07:17+00:00",
+      "previous_observed_at": "2026-12-07T20:07:17+00:00",
+      "observed_at": "2026-12-07T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
       "classification": "measured_change"
     },
     {
       "metric": "wti_price",
-      "previous": 84.370003,
-      "current": 81.360001,
-      "delta": -3.010002,
+      "previous": 81.360001,
+      "current": 81.260002,
+      "delta": -0.099999,
       "units": "USD",
-      "previous_observed_at": "2026-12-07T06:20:08+00:00",
-      "observed_at": "2026-12-07T19:57:21+00:00",
+      "previous_observed_at": "2026-12-07T19:57:21+00:00",
+      "observed_at": "2026-12-08T06:34:26+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1m&range=1d",
       "classification": "measured_change"
     }
