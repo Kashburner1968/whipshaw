@@ -1,7 +1,7 @@
 {
   "_meta": {
     "system_status": "ACTIVE_REGIME_EXCLUSION_MODE",
-    "timestamp_utc": "2026-12-10T09:21:23.002985Z",
+    "timestamp_utc": "2026-12-11T10:50:22.552274Z",
     "data_pipeline_node": "MACRO_GRAVITY_REVERSION_SPY_VALUATION_CORE"
   },
   "current_market_state": {
