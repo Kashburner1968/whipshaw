@@ -2,39 +2,39 @@
   "schema_version": "1.0",
   "feed_id": "WHIPSHAW_MARKET_QUOTES",
   "is_live": true,
-  "retrieved_at": "2026-12-11T15:25:16.908035+00:00",
+  "retrieved_at": "2026-12-12T07:47:21.763770+00:00",
   "metrics": {
     "spy_price": {
-      "value": 705.27002,
+      "value": 705.289978,
       "units": "USD",
-      "observed_at": "2026-12-11T15:25:09+00:00",
+      "observed_at": "2026-12-11T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
       "classification": "delayed_or_realtime_provider_quote",
       "provider": "Yahoo Finance chart endpoint",
       "exchange_delay_unknown": true
     },
     "wti_price": {
-      "value": 76.120003,
+      "value": 77.199997,
       "units": "USD",
-      "observed_at": "2026-12-11T15:15:13+00:00",
+      "observed_at": "2026-12-11T21:59:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1m&range=1d",
       "classification": "delayed_or_realtime_provider_quote",
       "provider": "Yahoo Finance chart endpoint",
       "exchange_delay_unknown": true
     },
     "equal_weight_price": {
-      "value": 213.154999,
+      "value": 211.910004,
       "units": "USD",
-      "observed_at": "2026-12-11T15:25:14+00:00",
+      "observed_at": "2026-12-11T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RSP?interval=1m&range=1d",
       "classification": "delayed_or_realtime_provider_quote",
       "provider": "Yahoo Finance chart endpoint",
       "exchange_delay_unknown": true
     },
     "energy_sector_price": {
-      "value": 58.970299,
+      "value": 58.82,
       "units": "USD",
-      "observed_at": "2026-12-11T15:25:12+00:00",
+      "observed_at": "2026-12-11T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=1m&range=1d",
       "classification": "delayed_or_realtime_provider_quote",
       "provider": "Yahoo Finance chart endpoint",
