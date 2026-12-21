@@ -3,12 +3,12 @@
   "findings": [
     {
       "metric": "wti_price",
-      "previous": 81.050003,
-      "current": 81.220001,
-      "delta": 0.169998,
+      "previous": 81.220001,
+      "current": 81.099998,
+      "delta": -0.120003,
       "units": "USD",
-      "previous_observed_at": "2026-12-18T21:59:53+00:00",
-      "observed_at": "2026-12-21T04:02:24+00:00",
+      "previous_observed_at": "2026-12-21T04:02:24+00:00",
+      "observed_at": "2026-12-21T11:42:46+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1m&range=1d",
       "classification": "measured_change"
     }
