@@ -1,38 +1,38 @@
 {
   "schema_version": "1.0",
   "feed_id": "WHIPSHAW_RECURRING_MARKET_BRIEF",
-  "retrieved_at": "2026-12-23T20:59:16.935623+00:00",
+  "retrieved_at": "2026-12-24T01:19:42.805050+00:00",
   "headline": "SPY, oil and market breadth proxies: latest observed prices and sourced context",
   "market_observations": [
     {
       "metric": "spy_price",
-      "value": 734.739929,
+      "value": 734.440002,
       "units": "USD",
-      "observed_at": "2026-12-23T20:59:01+00:00",
+      "observed_at": "2026-12-23T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
       "status": "observed"
     },
     {
       "metric": "wti_price",
-      "value": 81.410004,
+      "value": 81.18,
       "units": "USD",
-      "observed_at": "2026-12-23T20:49:07+00:00",
+      "observed_at": "2026-12-24T01:09:41+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1m&range=1d",
       "status": "observed"
     },
     {
       "metric": "equal_weight_price",
-      "value": 215.964996,
+      "value": 216.059998,
       "units": "USD",
-      "observed_at": "2026-12-23T20:59:10+00:00",
+      "observed_at": "2026-12-23T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RSP?interval=1m&range=1d",
       "status": "observed"
     },
     {
       "metric": "energy_sector_price",
-      "value": 61.505001,
+      "value": 61.540001,
       "units": "USD",
-      "observed_at": "2026-12-23T20:59:10+00:00",
+      "observed_at": "2026-12-23T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=1m&range=1d",
       "status": "observed"
     }
@@ -40,23 +40,23 @@
   "recent_measured_changes": [
     {
       "metric": "spy_price",
-      "previous": 729.77002,
-      "current": 734.739929,
-      "delta": 4.969909,
+      "previous": 734.739929,
+      "current": 734.440002,
+      "delta": -0.299927,
       "units": "USD",
-      "previous_observed_at": "2026-12-23T15:52:36+00:00",
-      "observed_at": "2026-12-23T20:59:01+00:00",
+      "previous_observed_at": "2026-12-23T20:59:01+00:00",
+      "observed_at": "2026-12-23T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
       "classification": "measured_change"
     },
     {
       "metric": "wti_price",
-      "previous": 81.07,
-      "current": 81.410004,
-      "delta": 0.340004,
+      "previous": 81.410004,
+      "current": 81.18,
+      "delta": -0.230004,
       "units": "USD",
-      "previous_observed_at": "2026-12-23T15:42:26+00:00",
-      "observed_at": "2026-12-23T20:49:07+00:00",
+      "previous_observed_at": "2026-12-23T20:49:07+00:00",
+      "observed_at": "2026-12-24T01:09:41+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1m&range=1d",
       "classification": "measured_change"
     }
