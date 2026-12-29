@@ -2,28 +2,17 @@
   "schema_version": "1.0",
   "findings": [
     {
-      "metric": "spy_price",
-      "previous": 740.22998,
-      "current": 738.580017,
-      "delta": -1.649963,
-      "units": "USD",
-      "previous_observed_at": "2026-12-24T18:00:00+00:00",
-      "observed_at": "2026-12-28T21:00:00+00:00",
-      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
-      "classification": "measured_change"
-    },
-    {
       "metric": "wti_price",
-      "previous": 81.239998,
-      "current": 80.139999,
-      "delta": -1.099999,
+      "previous": 80.139999,
+      "current": 80.900002,
+      "delta": 0.760003,
       "units": "USD",
-      "previous_observed_at": "2026-12-28T13:50:03+00:00",
-      "observed_at": "2026-12-28T23:34:41+00:00",
+      "previous_observed_at": "2026-12-28T23:34:41+00:00",
+      "observed_at": "2026-12-29T04:58:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1m&range=1d",
       "classification": "measured_change"
     }
   ],
-  "finding_count": 2,
+  "finding_count": 1,
   "conclusion": "Measured changes only; cannot establish investor identity, intent, or manipulation."
 }
