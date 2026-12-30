@@ -1,30 +1,30 @@
 {
   "schema_version": "1.0",
   "feed_id": "WHIPSHAW_RECURRING_MARKET_BRIEF",
-  "retrieved_at": "2026-12-30T16:36:37.828336+00:00",
+  "retrieved_at": "2026-12-30T22:28:04.867744+00:00",
   "headline": "SPY, oil and market breadth proxies: latest observed prices and sourced context",
   "market_observations": [
     {
       "metric": "spy_price",
-      "value": 731.950012,
+      "value": 729.609985,
       "units": "USD",
-      "observed_at": "2026-12-30T16:36:30+00:00",
+      "observed_at": "2026-12-30T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
       "status": "observed"
     },
     {
       "metric": "equal_weight_price",
-      "value": 216.024994,
+      "value": 215.380005,
       "units": "USD",
-      "observed_at": "2026-12-30T16:36:34+00:00",
+      "observed_at": "2026-12-30T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RSP?interval=1m&range=1d",
       "status": "observed"
     },
     {
       "metric": "energy_sector_price",
-      "value": 62.674999,
+      "value": 62.669998,
       "units": "USD",
-      "observed_at": "2026-12-30T16:36:36+00:00",
+      "observed_at": "2026-12-30T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=1m&range=1d",
       "status": "observed"
     },
@@ -40,12 +40,12 @@
   "recent_measured_changes": [
     {
       "metric": "spy_price",
-      "previous": 736.27002,
-      "current": 731.950012,
-      "delta": -4.320008,
+      "previous": 731.950012,
+      "current": 729.609985,
+      "delta": -2.340027,
       "units": "USD",
-      "previous_observed_at": "2026-12-29T21:00:00+00:00",
-      "observed_at": "2026-12-30T16:36:30+00:00",
+      "previous_observed_at": "2026-12-30T16:36:30+00:00",
+      "observed_at": "2026-12-30T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
       "classification": "measured_change"
     }
