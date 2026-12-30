@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "feed_id": "WHIPSHAW_MARKET_QUOTES",
   "is_live": true,
-  "retrieved_at": "2026-12-30T01:46:41.040703+00:00",
+  "retrieved_at": "2026-12-30T08:43:13.034506+00:00",
   "metrics": {
     "spy_price": {
       "value": 736.27002,
@@ -14,9 +14,9 @@
       "exchange_delay_unknown": true
     },
     "wti_price": {
-      "value": 78.540001,
+      "value": 77.900002,
       "units": "USD",
-      "observed_at": "2026-12-30T01:36:26+00:00",
+      "observed_at": "2026-12-30T08:33:11+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1m&range=1d",
       "classification": "delayed_or_realtime_provider_quote",
       "provider": "Yahoo Finance chart endpoint",
