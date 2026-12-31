@@ -3,12 +3,12 @@
   "findings": [
     {
       "metric": "spy_price",
-      "previous": 729.609985,
-      "current": 720.219971,
-      "delta": -9.390014,
+      "previous": 720.219971,
+      "current": 723.409973,
+      "delta": 3.190002,
       "units": "USD",
-      "previous_observed_at": "2026-12-30T21:00:00+00:00",
-      "observed_at": "2026-12-31T18:03:25+00:00",
+      "previous_observed_at": "2026-12-31T18:03:25+00:00",
+      "observed_at": "2026-12-31T21:00:00+00:00",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
       "classification": "measured_change"
     }
